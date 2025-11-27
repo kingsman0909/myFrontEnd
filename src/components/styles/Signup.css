@@ -1,0 +1,46 @@
+.signup {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  top: 50%;
+  left: 50%;
+  margin-top: 50px;
+  transform: translate(-50%, -50%);
+  min-width: 300px;
+  min-height: 400px;
+  background-color: gray;
+  border-radius: 10px;
+  color: lightgray;
+  gap: 30px;
+  align-items: center;
+}
+
+
+.signup h3{
+    margin-top: 50px;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.signup input{
+    scale: 1.2;
+    padding-left: 10px;
+    border: none;
+    border-bottom: 1px solid black;
+    background: transparent;
+    height: 30px;
+}
+
+.signup button{
+    width: 30%;
+    height: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: lightgray;
+}
+
+.signup button:hover{
+    background-color: rgb(185, 185, 185);
+}

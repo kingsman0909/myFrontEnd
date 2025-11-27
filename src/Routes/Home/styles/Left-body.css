@@ -1,0 +1,31 @@
+.left{
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    gap: 5px;
+}
+
+.User{
+    display: flex;
+    cursor: pointer;
+    padding-left: 20px;
+    align-items: center;
+    border-radius: 10px;
+    gap: 10px;
+    width: 80%;
+}
+
+.User:hover{
+    background-color: gray;
+}
+
+.User img{
+    max-width: 40px;
+    max-height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.Friends{
+    margin-top: 30px;
+}

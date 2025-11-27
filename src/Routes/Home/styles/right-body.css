@@ -1,0 +1,28 @@
+.right{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+    gap: 10px;
+}
+
+.friend img{
+    max-width: 40px;
+    max-height: 40px;
+    border-radius: 50%;
+}
+
+.friend{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px;
+    width: 90%;
+}
+
+.friend:hover{
+    background-color: gray;
+    border-radius: 8px;
+    cursor: pointer;
+}

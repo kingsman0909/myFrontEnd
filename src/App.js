@@ -1,24 +1,39 @@
-import logo from './logo.svg';
-import './App.css';
+import HomePage from './Routes/Home/Home';
+import { Routes, Route, Navigate } from "react-router-dom";
+import React, {useState} from 'react';
+import LoginPage from './components/LoginPage';
+import Profile from './Routes/Home/Profile';
 
 function App() {
+
+  const [isLoggedIn, setIsLoggedIn] = useState(() => {
+    return localStorage.getItem("isLoggedIn") === "true";
+  });
+
+  const logged = () => {
+    setIsLoggedIn(true);
+    localStorage.setItem("isLoggedIn", "true");
+  };
+
+// Function to log out
+  const logOut = () => {
+    setIsLoggedIn(false);
+    localStorage.setItem("isLoggedIn", "false");
+  };
+
+  
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+        <Routes>
+          <Route path='/' element={isLoggedIn ? <Navigate to="/Home" replace/> : <LoginPage loggingIn = {logged}/>} />
+          <Route path='/Home' element={isLoggedIn ? <HomePage logout = {logOut}/> : <Navigate to="/" replace/>} />
+          <Route 
+              path="/profile" 
+              element={isLoggedIn ? <Profile logout = {logOut}/> : <Navigate to="/" replace/>} 
+          />
+
+        </Routes>
+    </>
   );
 }
 

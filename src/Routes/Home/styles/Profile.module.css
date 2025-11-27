@@ -1,0 +1,227 @@
+.profile{
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 60px);
+}
+
+.content-wrapper{
+    overflow-y: auto;
+}
+
+.prof-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 60%;
+    margin-inline: auto;
+}
+
+.profile h1,
+.profile h2,
+.profile h3,
+.profile h4,
+.profile h5 {
+    padding: 0;
+    margin: 0;
+}
+
+.section1{
+    background-color: rgb(58, 57, 57);
+    border-radius: 10px;
+}
+
+.profile p {
+    padding: 0;
+    margin: 0;
+}
+hr{
+    padding: 0;
+    margin: 0;
+}
+
+.cover-photo{
+    height: 500px;
+    background-color: gray;
+    position: relative;
+    z-index: 0;
+    cursor: pointer;
+}
+
+.cover-photo:hover{
+    opacity: 0.9;
+}
+
+.cover-photo button{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 20px;
+    height: 35px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cover-photo button:hover{
+    opacity: 0.8;
+}
+
+.cover-bottom{
+    display: flex;
+    height: fit-content;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.side1 img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 50px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+}
+.side1{
+    display: flex;
+    height: 150px;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.side2{
+    height: fit-content;
+    display: flex;
+    margin-top: 20px;
+    gap: 8px;
+}
+
+.side2 button{
+    height: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
+
+.side2 button:hover{
+    opacity: 0.8;
+}
+
+.navigator{
+    display: flex;
+    width: 50%;
+    z-index: 2;
+}
+
+.navigator div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    color: rgb(197, 197, 197);
+    width: 80px;
+    cursor: pointer;
+    margin: 2px;
+    border-radius: 5px;
+}
+
+.navigator p{
+    padding: 0;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.navigator div:hover{
+    background-color: gray;
+}
+
+.section2{
+    display: flex;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.left {
+    background-color: rgb(58, 57, 57);
+     position: sticky;
+     display: flex;
+     gap: 50px;
+     flex-direction: column;
+     width: 30%;
+     top: calc(0px - 30vh); /* Sticks to the top of the nearest scrollable ancestor (.content-wrapper) */
+     height: fit-content; /* Keep your fixed height */
+     /* Ensure it doesn't shrink in flex */
+     flex-shrink: 0;
+     border-radius: 10px;
+     align-items: center;
+}
+.left h1{
+    align-self: flex-start;
+    margin-left: 10px;
+}
+
+.left button{
+    width: 80%;
+    border: none;
+    border-radius: 10px;
+    height: 30px;
+    background-color: gray;
+    margin-bottom: 20px;
+}
+
+
+.right {
+    border-radius: 10px;
+    background-color: rgb(58, 57, 57);
+     /* Allow the right side to grow and scroll if needed */
+     flex: 1; /* Takes remaining space in the flex container */
+     min-height: 500px; /* Match left height initially, but allow it to grow */
+     overflow-y: auto; /* If posts exceed height, add internal scroll to right only */
+   }
+
+.postList{
+    background-color: rgb(58, 57, 57);
+    padding-inline: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media screen and (max-width: 900px) {
+    .section2{
+        display: flex;
+        flex-direction: column;
+    }
+    .left{
+        position: static;
+        width: 100%;
+    }
+    body{
+        font-size: 10px;
+    }
+    button{
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .cover-bottom{
+        flex-direction: column;
+    }
+
+    
+}
+
+@media screen and (max-width: 600px) {
+    .prof-content{
+        margin-inline: 0;
+        width: 100%;
+    }
+    body{
+        font-size: 10px;
+    }
+    button{
+        font-size: 10px;
+    }
+}

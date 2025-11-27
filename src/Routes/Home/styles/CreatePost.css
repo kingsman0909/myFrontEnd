@@ -1,0 +1,56 @@
+.createPost {
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  min-height: 500px;
+  padding: 20px;
+  background-color: gray;
+  align-items: center;
+  min-width: 20%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin-inline: auto;
+  border-radius: 10px;
+  z-index: 2;
+}
+
+.createPost h1{
+    position: absolute;
+    font-weight: 1;
+    top: 0;
+    right: 0;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.x1{
+    transform: rotateZ(10deg);
+}
+
+.x2{
+    transform: rotateZ(-10deg);
+}
+
+.createPost h3{
+    font-size: 40px;
+}
+
+.createPost form{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.createPost form input{
+    border: none;
+    height: 25px;
+    padding-left: 20px;
+}
+
+.createPost form button{
+    height: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+}

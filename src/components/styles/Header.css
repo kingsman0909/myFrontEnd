@@ -1,0 +1,85 @@
+.header img{
+    height: 50px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px -2px rgb(177, 115, 1);
+    cursor: pointer;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    background-color: lightgray;
+    color: black;
+    width: 100%;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.h-side1{
+    display: flex;
+    gap: 20px;
+    align-items: center;     /* take up remaining space naturally */
+    min-width: 0;     /* allows shrink */
+    padding: 0;
+    margin: 0;
+}
+
+.left{
+    padding: 0;
+}
+
+.h-side1 ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hamburger{
+    display: none;
+}
+
+.h-side2{
+    display: flex;
+    gap: 20px;
+    justify-self: center;
+}
+
+.h-side2 button{
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.h-side2 button:hover{
+    background-color: gray;
+}
+
+.h-side1 ul li{
+    cursor: pointer;
+    border-bottom: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.h-side1 ul li:hover{
+    border-color: black;
+}
+
+.h-side1, .h-side2 {
+  min-width: 0;  /* allows shrink */
+  flex-shrink: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .h-side1 ul {
+    display: none; /* hide menu on mobile */
+  }
+  .hamburger {
+    display: block; /* show hamburger icon */
+  }
+}
